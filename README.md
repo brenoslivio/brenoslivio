@@ -15,7 +15,7 @@ name="Breno Livio Silva de Almeida"
 pronouns="he/him"
 country="Brazil"
 doing="Studying Bioinformatics and Machine Learning"
-fact="Animals are my friends, and I don't eat my friends."
+fact="I don't eat anything that farts."
 ```
 ---
 

@@ -1,7 +1,9 @@
 Hello there! I'm Breno Livio :)
 
 <img align='right' src="https://media2.giphy.com/media/biswiZXMZOiOtlozZy/source.gif" width="230">
-<em>Bachelor's degree in Computer Science @ <a href="https://www5.usp.br/">University of São Paulo</a> <img src="https://escolaeducacao.com.br/wp-content/uploads/2018/09/usp-curso-de-historia.jpg" width="30"></br>
+<em>Double-degree PhD Student in Computer Science @ <a href="https://www5.usp.br/">University of São Paulo</a> and <a href="https://www.uni-leipzig.de/">University of Leipzig</a></br>
+</em>
+<em>Bachelor's degree in Computer Science @ <a href="https://www5.usp.br/">University of São Paulo</a></br>
 </em>
 
 [![Linkedin: brenoslivio](https://img.shields.io/badge/-brenoslivio-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/brenoslivio/)](https://www.linkedin.com/in/brenoslivio/)
@@ -21,4 +23,4 @@ fact="I don't eat anything that farts."
 
 I'm probably researching and coding right now, listening to some "avant-garde" things:
 
-[![spotify-github-profile](https://spotify-github-profile.vercel.app/api/view?uid=317sjwzuvouoyzkmp44a7njrfdyy&cover_image=false&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=8e4eb1&bar_color_cover=false)](https://spotify-github-profile.vercel.app/api/view?uid=317sjwzuvouoyzkmp44a7njrfdyy&redirect=true)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=317sjwzuvouoyzkmp44a7njrfdyy&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&bar_color=973caa&bar_color_cover=false&mode=dark)](https://spotify-github-profile.kittinanx.com/api/view?uid=317sjwzuvouoyzkmp44a7njrfdyy&redirect=true)

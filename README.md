@@ -1,10 +1,9 @@
 Hello there! I'm Breno Livio :)
 
 <img align='right' src="https://media2.giphy.com/media/biswiZXMZOiOtlozZy/source.gif" width="230">
-<!--
+
 <em>Double-degree PhD Student in Computer Science @ <a href="https://www5.usp.br/">University of São Paulo</a> and <a href="https://www.uni-leipzig.de/">University of Leipzig</a></br>
 </em>
--->
 <em>BSc Degree in Computer Science - Special Studies in Data Science and Data Engineering @ <a href="https://www5.usp.br/">University of São Paulo</a></br>
 </em>
 

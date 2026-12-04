@@ -24,4 +24,6 @@ fact="I don't eat anything that farts."
 
 I'm probably researching and coding right now, listening to some "avant-garde" things:
 
-[See what I’m playing right now on my website](https://breno.science/#media-panel)
+<a href="https://breno.science/#media-panel">
+  <img src="https://media.breno.science/profile/playback.png" width="460" alt="My recent music, movies, and series and this week’s playback minutes. Open the live playback widget.">
+</a>

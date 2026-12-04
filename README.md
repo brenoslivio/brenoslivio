@@ -24,4 +24,4 @@ fact="I don't eat anything that farts."
 
 I'm probably researching and coding right now, listening to some "avant-garde" things:
 
-[![Breno's current Spotify status](https://raw.githubusercontent.com/brenoslivio/brenoslivio.github.io/spotify-data/spotify.svg)](https://brenoslivio.github.io/)
+[See what I’m playing right now on my website](https://breno.science/#media-panel)
